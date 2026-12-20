@@ -23,6 +23,7 @@ public class IntervaloPremioService {
 			return new IntervalosPremiosRespostaDTO(List.of(), List.of());
 		}
 
+		//lambda pra calcular menor e maior intervalo entre os produtores
 		int menorIntervalo = intervalos.stream().mapToInt(IntervaloPremioDTO::getIntervalo).min().getAsInt();
 		int maiorIntervalo = intervalos.stream().mapToInt(IntervaloPremioDTO::getIntervalo).max().getAsInt();
 
