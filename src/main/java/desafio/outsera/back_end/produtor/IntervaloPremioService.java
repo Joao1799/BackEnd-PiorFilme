@@ -10,14 +10,14 @@ import desafio.outsera.back_end.filme.FilmeRepository;
 @Service
 public class IntervaloPremioService {
 
-	private final FilmeRepository filmeRepositorio;
+	private final FilmeRepository filmeRepository;
 
-	public IntervaloPremioService(FilmeRepository filmeRepositorio) {
-		this.filmeRepositorio = filmeRepositorio;
+	public IntervaloPremioService(FilmeRepository filmeRepository) {
+		this.filmeRepository = filmeRepository;
 	}
 
 	public IntervalosPremiosRespostaDTO buscarMenoresEMaioresIntervalos() {
-		List<IntervaloPremioDTO> intervalos = calcularIntervalos(filmeRepositorio.buscarVitoriasOrdenadasPorProdutorEAno());
+		List<IntervaloPremioDTO> intervalos = calcularIntervalos(filmeRepository.buscarVitoriasOrdenadasPorProdutorEAno());
 
 		if (intervalos.isEmpty()) {
 			return new IntervalosPremiosRespostaDTO(List.of(), List.of());

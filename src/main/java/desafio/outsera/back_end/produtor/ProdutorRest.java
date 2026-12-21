@@ -8,16 +8,15 @@ import org.springframework.web.bind.annotation.RestController;
 @RequestMapping("/produtores")
 public class ProdutorRest {
 
-    private final IntervaloPremioService intervaloPremiosService;
+    private final IntervaloPremioService intervaloPremioService;
 
-	public ProdutorRest(IntervaloPremioService intervaloPremiosService) {
-		this.intervaloPremiosService = intervaloPremiosService;
+	public ProdutorRest(IntervaloPremioService intervaloPremioService) {
+		this.intervaloPremioService = intervaloPremioService;
 	}
 
 	@GetMapping("/intervalos-premios")
 	public IntervalosPremiosRespostaDTO buscarIntervalosPremios() {
-		return intervaloPremiosService.buscarMenoresEMaioresIntervalos();
+		return intervaloPremioService.buscarMenoresEMaioresIntervalos();
 	}
 
-    
 }

@@ -35,6 +35,7 @@ public class ImportarFilmes implements ApplicationRunner {
 			}
 		}
 
+		//salva tud no H2
 		filmeRepository.saveAll(filmes);
 	}
 
